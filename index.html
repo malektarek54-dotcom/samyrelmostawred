@@ -1,0 +1,1299 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SAMYR EL-MOSTWRYD | TECH WAY — Laptop Trading</title>
+  <!-- Google Fonts: Plus Jakarta Sans & Rajdhani -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Rajdhani:wght@600;700;800&display=swap" rel="stylesheet" />
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            display: ['Rajdhani', 'sans-serif'],
+          },
+          colors: {
+            brandBlack: '#050505',
+            brandDark: '#0D0D0D',
+            brandCard: '#141414',
+            brandBorder: '#262626',
+            brandOrange: '#E84122',
+            brandAmber: '#F9A825',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #050505;
+      color: #f5f5f5;
+      overflow-x: hidden;
+      /* Subtle tech circuit grid lines matching the logo backdrop */
+      background-image:
+        radial-gradient(circle at 50% 0%, rgba(232, 65, 34, 0.14), transparent 55%),
+        linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+      background-size: 100% 100%, 44px 44px, 44px 44px;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #050505;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #262626;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #E84122;
+    }
+
+    /* Brand Gradient Text & Surfaces */
+    .brand-gradient-text {
+      background: linear-gradient(90deg, #E84122 0%, #FF6D00 50%, #F9A825 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .brand-gradient-bg {
+      background: linear-gradient(90deg, #E84122 0%, #F4511E 50%, #F9A825 100%);
+    }
+    .brand-gradient-bg:hover {
+      background: linear-gradient(90deg, #FF5722 0%, #FF7043 50%, #FFB300 100%);
+    }
+    .brand-border-glow:hover {
+      border-color: rgba(249, 168, 37, 0.55);
+      box-shadow: 0 12px 32px -8px rgba(232, 65, 34, 0.25);
+    }
+
+    /* Glass Header */
+    .glass-header {
+      background: rgba(5, 5, 5, 0.90);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+
+    /* Range Input */
+    input[type="range"] {
+      accent-color: #F9A825;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-[#E84122] selection:text-white">
+
+  <!-- Top Warranty & Shipping Announcement Bar -->
+  <div class="brand-gradient-bg text-white text-xs sm:text-sm py-2 px-4 text-center font-bold tracking-wide shadow-md">
+    <div class="max-w-7xl mx-auto flex items-center justify-center gap-3 flex-wrap">
+      <span><i class="fa-solid fa-shield-halved mr-1.5"></i>1-Year Full Hardware Warranty on All Laptops</span>
+      <span class="hidden sm:inline opacity-60">•</span>
+      <span><i class="fa-solid fa-rotate-left mr-1.5"></i>14-Day Hassle-Free Exchange &amp; Return</span>
+      <span class="hidden md:inline opacity-60">•</span>
+      <span class="hidden md:inline"><i class="fa-solid fa-truck-fast mr-1.5"></i>Fast Insured Delivery Across Egypt</span>
+    </div>
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="sticky top-0 z-40 glass-header border-b border-neutral-800/90">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-18 sm:h-20 py-2 gap-3">
+        <!-- Brand Logo & Title -->
+        <a href="#home" class="flex items-center gap-3 shrink-0 group">
+          <div class="relative w-14 h-12 sm:w-16 sm:h-14 rounded-xl overflow-hidden bg-black border border-neutral-800 group-hover:border-[#F9A825]/60 transition flex items-center justify-center shadow-lg">
+            <img
+              src="23854.jpg"
+              alt="SAMYR EL-MOSTWRYD TECH WAY Logo"
+              class="w-full h-full object-contain"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <!-- Inline SVG Fallback matching exact logo emblem if image file isn't in local folder -->
+            <div class="hidden w-full h-full items-center justify-center bg-black px-1">
+              <svg viewBox="0 0 120 70" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="logoGrad" x1="0" y1="0" x2="120" y2="0" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#E84122"/>
+                    <stop offset="100%" stop-color="#F9A825"/>
+                  </linearGradient>
+                </defs>
+                <rect x="4" y="12" width="112" height="46" rx="23" fill="#050505" stroke="url(#logoGrad)" stroke-width="4"/>
+                <circle cx="28" cy="35" r="16" fill="#E84122"/>
+                <text x="28" y="42" text-anchor="middle" fill="#FFFFFF" font-family="Rajdhani, sans-serif" font-weight="800" font-size="22">S</text>
+                <text x="76" y="34" text-anchor="middle" fill="url(#logoGrad)" font-family="Rajdhani, sans-serif" font-weight="800" font-size="14">AMYR</text>
+                <text x="76" y="47" text-anchor="middle" fill="#F9A825" font-family="Rajdhani, sans-serif" font-weight="700" font-size="8">TECH WAY</text>
+              </svg>
+            </div>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-display text-lg sm:text-xl font-extrabold tracking-wider text-white leading-none uppercase">
+              SAMYR <span class="brand-gradient-text">EL-MOSTWRYD</span>
+            </span>
+            <span class="text-[11px] sm:text-xs font-bold tracking-[0.18em] text-[#F9A825] uppercase mt-1">
+              TECH WAY • Laptop Trading
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-6 text-sm font-bold text-neutral-300">
+          <a href="#home" class="hover:text-[#F9A825] transition">Home</a>
+          <a href="#catalog" onclick="quickFilterCondition('ALL')" class="hover:text-[#F9A825] transition">Catalog (65)</a>
+          <a href="#catalog" onclick="quickFilterCondition('Imported (Grade A)')" class="hover:text-[#F9A825] transition">Imported</a>
+          <a href="#catalog" onclick="quickFilterCondition('Brand New / Gaming')" class="hover:text-[#F9A825] transition">New &amp; Gaming</a>
+          <a href="#warranty" class="hover:text-[#F9A825] transition">Warranty</a>
+          <a href="#footer" class="hover:text-[#F9A825] transition">Contact</a>
+        </nav>
+
+        <!-- Search & WhatsApp CTA -->
+        <div class="flex items-center gap-2 sm:gap-3 flex-1 max-w-xs sm:max-w-sm lg:max-w-xs justify-end">
+          <div class="relative w-full">
+            <input
+              type="text"
+              id="navSearchInput"
+              placeholder="Search model, CPU, GPU..."
+              class="w-full bg-neutral-900/95 border border-neutral-800 focus:border-[#F9A825] rounded-xl py-2 pl-9 pr-3 text-xs sm:text-sm text-white placeholder-neutral-500 focus:outline-none transition"
+            />
+            <i class="fa-solid fa-magnifying-glass absolute left-3 top-1/2 -translate-y-1/2 text-neutral-500 text-xs"></i>
+          </div>
+          <a
+            href="https://wa.me/201123457185"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="shrink-0 bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-3.5 py-2 rounded-xl text-xs sm:text-sm flex items-center gap-1.5 shadow-lg shadow-emerald-600/20 transition"
+            title="WhatsApp Direct: 01123457185"
+          >
+            <i class="fa-brands fa-whatsapp text-base"></i>
+            <span class="hidden sm:inline">01123457185</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Mobile Quick Navigation Strip -->
+      <div class="flex lg:hidden items-center gap-2 overflow-x-auto pb-2.5 pt-1 text-xs font-bold text-neutral-300">
+        <a href="#home" class="shrink-0 px-3 py-1.5 rounded-lg bg-neutral-900 border border-neutral-800 hover:border-[#F9A825]">Home</a>
+        <a href="#catalog" onclick="quickFilterCondition('ALL')" class="shrink-0 px-3 py-1.5 rounded-lg bg-neutral-900 border border-neutral-800 hover:border-[#F9A825]">All (65)</a>
+        <a href="#catalog" onclick="quickFilterCondition('Imported (Grade A)')" class="shrink-0 px-3 py-1.5 rounded-lg bg-neutral-900 border border-neutral-800 hover:border-[#F9A825]">Imported</a>
+        <a href="#catalog" onclick="quickFilterCondition('Brand New / Gaming')" class="shrink-0 px-3 py-1.5 rounded-lg bg-neutral-900 border border-neutral-800 hover:border-[#F9A825]">New &amp; Gaming</a>
+        <a href="#warranty" class="shrink-0 px-3 py-1.5 rounded-lg bg-neutral-900 border border-neutral-800 hover:border-[#F9A825]">Warranty</a>
+        <a href="#footer" class="shrink-0 px-3 py-1.5 rounded-lg bg-neutral-900 border border-neutral-800 hover:border-[#F9A825]">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="relative overflow-hidden pt-10 pb-14 sm:pt-16 sm:pb-20 border-b border-neutral-800/90">
+    <!-- Fiery Ambient Glows -->
+    <div class="absolute -top-28 left-1/4 w-96 h-96 bg-[#E84122]/15 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute -bottom-28 right-1/4 w-96 h-96 bg-[#F9A825]/10 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+        <!-- Left Hero Copy -->
+        <div class="lg:col-span-7 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#E84122]/15 border border-[#E84122]/40 text-[#F9A825] text-xs sm:text-sm font-bold mb-5">
+            <span class="w-2 h-2 rounded-full bg-[#E84122] animate-ping"></span>
+            <span>65 Ready-to-Ship Models • 15,000 EGP to 90,000 EGP</span>
+          </div>
+
+          <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-[1.12] uppercase tracking-tight mb-4">
+            Power Your Workflow &amp; Gaming With <span class="brand-gradient-text">SAMYR EL-MOSTWRYD</span>
+          </h1>
+
+          <p class="text-neutral-300 text-sm sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed mb-7">
+            Welcome to <strong class="text-white">TECH WAY Laptop Trading</strong> — Egypt’s trusted destination for <strong class="text-[#F9A825]">Grade-A Imported Business Workstations</strong> and <strong class="text-[#FF6D00]">Brand-New High-FPS Gaming Laptops</strong>. Every device is backed by a full 1-year warranty and 14-day exchange/return guarantee.
+          </p>
+
+          <!-- Warranty & Quality Pills -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-8">
+            <div class="bg-[#141414] border border-neutral-800 rounded-2xl p-3.5 flex items-center gap-3">
+              <div class="w-10 h-10 rounded-xl bg-[#E84122]/15 text-[#E84122] flex items-center justify-center text-lg shrink-0">
+                <i class="fa-solid fa-award"></i>
+              </div>
+              <div class="text-left">
+                <p class="text-xs sm:text-sm font-extrabold text-white">1-Year Warranty</p>
+                <p class="text-[11px] text-neutral-400">Full hardware coverage</p>
+              </div>
+            </div>
+
+            <div class="bg-[#141414] border border-neutral-800 rounded-2xl p-3.5 flex items-center gap-3">
+              <div class="w-10 h-10 rounded-xl bg-[#F9A825]/15 text-[#F9A825] flex items-center justify-center text-lg shrink-0">
+                <i class="fa-solid fa-rotate-left"></i>
+              </div>
+              <div class="text-left">
+                <p class="text-xs sm:text-sm font-extrabold text-white">14-Day Return</p>
+                <p class="text-[11px] text-neutral-400">Exchange or full refund</p>
+              </div>
+            </div>
+
+            <div class="bg-[#141414] border border-neutral-800 rounded-2xl p-3.5 flex items-center gap-3">
+              <div class="w-10 h-10 rounded-xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center text-lg shrink-0">
+                <i class="fa-solid fa-circle-check"></i>
+              </div>
+              <div class="text-left">
+                <p class="text-xs sm:text-sm font-extrabold text-white">25-Point Tested</p>
+                <p class="text-[11px] text-neutral-400">Grade-A &amp; Factory Sealed</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- CTA Buttons -->
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+            <a href="#catalog" class="w-full sm:w-auto px-8 py-4 rounded-2xl brand-gradient-bg text-white font-extrabold text-sm sm:text-base shadow-xl shadow-[#E84122]/25 transition transform hover:-translate-y-0.5 flex items-center justify-center gap-2.5">
+              <i class="fa-solid fa-laptop"></i>
+              <span>Explore All 65 Models</span>
+            </a>
+            <a href="https://wa.me/201123457185" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-7 py-4 rounded-2xl bg-[#141414] hover:bg-neutral-900 border border-neutral-700 hover:border-[#F9A825]/60 text-white font-bold text-sm sm:text-base transition flex items-center justify-center gap-2">
+              <i class="fa-brands fa-whatsapp text-emerald-400 text-xl"></i>
+              <span>WhatsApp: 01123457185</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Hero Brand Showcase Card -->
+        <div class="lg:col-span-5">
+          <div class="relative bg-black border border-neutral-800 rounded-3xl p-6 sm:p-8 shadow-2xl overflow-hidden">
+            <div class="absolute inset-0 bg-gradient-to-tr from-[#E84122]/15 via-transparent to-[#F9A825]/15 pointer-events-none"></div>
+            <div class="relative z-10 flex flex-col items-center text-center">
+              <img
+                src="23854.jpg"
+                alt="SAMYR EL-MOSTWRYD TECH WAY Laptop Trading"
+                class="w-full max-w-[320px] h-auto rounded-2xl object-contain mb-4 drop-shadow-[0_0_25px_rgba(232,65,34,0.3)]"
+                onerror="this.style.display='none'; document.getElementById('heroLogoFallback').style.display='block';"
+              />
+              <!-- High-precision SVG Emblem Fallback -->
+              <div id="heroLogoFallback" class="hidden w-full max-w-[320px] py-4 mb-4">
+                <svg viewBox="0 0 360 220" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="heroGrad" x1="0" y1="0" x2="360" y2="0" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#E84122"/>
+                      <stop offset="55%" stop-color="#FF6D00"/>
+                      <stop offset="100%" stop-color="#F9A825"/>
+                    </linearGradient>
+                  </defs>
+                  <!-- Geometric Origami Falcon Emblem -->
+                  <polygon points="130,15 185,55 150,62" fill="#E84122"/>
+                  <polygon points="185,55 225,48 195,72" fill="#F9A825"/>
+                  <polygon points="150,62 195,72 165,92 125,85" fill="#FF6D00"/>
+                  <!-- Pill Frame -->
+                  <rect x="20" y="92" width="320" height="78" rx="39" fill="#050505" stroke="url(#heroGrad)" stroke-width="6"/>
+                  <circle cx="62" cy="131" r="30" fill="#E84122"/>
+                  <text x="62" y="143" text-anchor="middle" fill="#FFFFFF" font-family="Rajdhani, sans-serif" font-weight="800" font-size="38">S</text>
+                  <text x="195" y="130" text-anchor="middle" fill="url(#heroGrad)" font-family="Rajdhani, sans-serif" font-weight="800" font-size="34" letter-spacing="2">AMYR</text>
+                  <text x="195" y="154" text-anchor="middle" fill="#F9A825" font-family="Rajdhani, sans-serif" font-weight="700" font-size="16" letter-spacing="1.5">EL-MOSTWRYD</text>
+                  <text x="180" y="196" text-anchor="middle" fill="url(#heroGrad)" font-family="Rajdhani, sans-serif" font-weight="800" font-size="24" letter-spacing="4">TECH WAY</text>
+                  <text x="180" y="214" text-anchor="middle" fill="#F9A825" font-family="Plus Jakarta Sans, sans-serif" font-weight="600" font-size="12" letter-spacing="5">Laptop Trading</text>
+                </svg>
+              </div>
+
+              <div class="w-full grid grid-cols-3 gap-2 pt-4 border-t border-neutral-800/90 text-center">
+                <div>
+                  <span class="font-display text-2xl font-extrabold brand-gradient-text block">65</span>
+                  <span class="text-[11px] text-neutral-400 font-semibold">Active Models</span>
+                </div>
+                <div class="border-x border-neutral-800">
+                  <span class="font-display text-2xl font-extrabold text-white block">15K–90K</span>
+                  <span class="text-[11px] text-neutral-400 font-semibold">EGP Budget Range</span>
+                </div>
+                <div>
+                  <span class="font-display text-2xl font-extrabold text-[#F9A825] block">100%</span>
+                  <span class="text-[11px] text-neutral-400 font-semibold">Tested &amp; Insured</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive 65-Model Product Catalog -->
+  <section id="catalog" class="py-12 sm:py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Section Title & Counter -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <span class="text-[#F9A825] font-bold text-xs sm:text-sm uppercase tracking-widest">SAMYR EL-MOSTWRYD INVENTORY</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-white uppercase mt-1">
+            Browse All <span class="brand-gradient-text">65 Laptop Models</span>
+          </h2>
+        </div>
+        <div class="text-sm text-neutral-300 bg-[#141414] border border-neutral-800 px-4 py-2.5 rounded-xl flex items-center gap-2 self-start md:self-auto">
+          <i class="fa-solid fa-layer-group text-[#F9A825]"></i>
+          <span>Showing <strong id="visibleCount" class="text-[#F9A825]">65</strong> of <strong class="text-white">65</strong> laptops</span>
+        </div>
+      </div>
+
+      <!-- Filter & Search Control Panel -->
+      <div class="bg-[#141414] border border-neutral-800 rounded-3xl p-4 sm:p-6 mb-8 shadow-2xl">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-4 items-end">
+
+          <!-- Condition Tabs -->
+          <div class="lg:col-span-4">
+            <label class="block text-xs font-bold text-neutral-400 uppercase tracking-wider mb-2">Condition Category</label>
+            <div class="grid grid-cols-3 gap-1.5 bg-[#050505] p-1.5 rounded-2xl border border-neutral-800">
+              <button type="button" data-cond="ALL" class="cond-btn py-2 px-2 rounded-xl text-xs font-extrabold brand-gradient-bg text-white transition">
+                All (65)
+              </button>
+              <button type="button" data-cond="Imported (Grade A)" class="cond-btn py-2 px-2 rounded-xl text-xs font-bold text-neutral-400 hover:text-white transition">
+                Imported
+              </button>
+              <button type="button" data-cond="Brand New / Gaming" class="cond-btn py-2 px-2 rounded-xl text-xs font-bold text-neutral-400 hover:text-white transition">
+                New / Gaming
+              </button>
+            </div>
+          </div>
+
+          <!-- Brand Filter -->
+          <div class="lg:col-span-3">
+            <label for="brandSelect" class="block text-xs font-bold text-neutral-400 uppercase tracking-wider mb-2">Brand</label>
+            <select id="brandSelect" class="w-full bg-[#050505] border border-neutral-800 focus:border-[#F9A825] rounded-2xl py-2.5 px-3.5 text-sm text-white font-semibold focus:outline-none">
+              <option value="ALL">All Brands (Dell, HP, Lenovo...)</option>
+              <option value="Dell">Dell</option>
+              <option value="HP">HP</option>
+              <option value="Lenovo">Lenovo</option>
+              <option value="ASUS">ASUS</option>
+              <option value="MSI">MSI</option>
+              <option value="Acer">Acer</option>
+              <option value="Apple">Apple MacBook</option>
+            </select>
+          </div>
+
+          <!-- Max Price Range Slider -->
+          <div class="lg:col-span-3">
+            <div class="flex items-center justify-between text-xs font-bold mb-2">
+              <span class="text-neutral-400 uppercase tracking-wider">Max Budget:</span>
+              <span id="maxPriceLabel" class="text-[#F9A825] font-extrabold">90,000 EGP</span>
+            </div>
+            <input
+              type="range"
+              id="maxPriceRange"
+              min="15000"
+              max="90000"
+              step="1000"
+              value="90000"
+              class="w-full h-2 bg-neutral-800 rounded-lg cursor-pointer"
+            />
+            <div class="flex justify-between text-[11px] text-neutral-500 mt-1">
+              <span>15,000 EGP</span>
+              <span>90,000 EGP</span>
+            </div>
+          </div>
+
+          <!-- Sort Selector -->
+          <div class="lg:col-span-2">
+            <label for="sortSelect" class="block text-xs font-bold text-neutral-400 uppercase tracking-wider mb-2">Sort By</label>
+            <select id="sortSelect" class="w-full bg-[#050505] border border-neutral-800 focus:border-[#F9A825] rounded-2xl py-2.5 px-3 text-sm text-white font-semibold focus:outline-none">
+              <option value="default">Featured Order</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="stock-desc">Highest Stock</option>
+            </select>
+          </div>
+
+        </div>
+
+        <!-- Search & Reset Row -->
+        <div class="mt-4 pt-4 border-t border-neutral-800/90 flex flex-col sm:flex-row items-center justify-between gap-3">
+          <div class="relative w-full sm:max-w-md">
+            <input
+              type="text"
+              id="catalogSearchInput"
+              placeholder="Search by model, CPU, RTX GPU, or RAM (e.g., Legion, RTX 4060, i7)..."
+              class="w-full bg-[#050505] border border-neutral-800 focus:border-[#F9A825] rounded-xl py-2.5 pl-10 pr-4 text-sm text-white placeholder-neutral-500 focus:outline-none"
+            />
+            <i class="fa-solid fa-search absolute left-3.5 top-1/2 -translate-y-1/2 text-neutral-500"></i>
+          </div>
+
+          <button
+            type="button"
+            id="resetFiltersBtn"
+            class="w-full sm:w-auto px-4 py-2.5 rounded-xl bg-neutral-900 hover:bg-neutral-800 border border-neutral-700 text-neutral-200 text-xs font-bold transition flex items-center justify-center gap-2"
+          >
+            <i class="fa-solid fa-filter-circle-xmark text-[#E84122]"></i>
+            <span>Reset Filters</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Products Grid -->
+      <div id="productsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+        <!-- Cards rendered dynamically by JavaScript -->
+      </div>
+
+      <!-- Empty State -->
+      <div id="emptyState" class="hidden text-center py-16 bg-[#141414] border border-neutral-800 rounded-3xl">
+        <div class="w-16 h-16 rounded-2xl bg-neutral-900 text-[#F9A825] flex items-center justify-center text-3xl mx-auto mb-4">
+          <i class="fa-solid fa-laptop-file"></i>
+        </div>
+        <h3 class="text-xl font-bold text-white mb-2">No Laptops Match Your Current Filters</h3>
+        <p class="text-neutral-400 text-sm mb-6">Try increasing your max budget or clearing the search query to view all 65 models.</p>
+        <button type="button" onclick="resetAllFilters()" class="px-6 py-3 rounded-xl brand-gradient-bg text-white font-extrabold text-sm transition">
+          Show All 65 Models
+        </button>
+      </div>
+
+      <!-- Pagination Controls -->
+      <div id="paginationContainer" class="mt-10 flex flex-wrap items-center justify-center gap-2">
+        <!-- Pagination buttons injected dynamically -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Dedicated Warranty & Customer Protection Section -->
+  <section id="warranty" class="py-14 bg-[#0D0D0D] border-y border-neutral-800/90">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="text-[#F9A825] font-bold text-xs uppercase tracking-widest">100% Buyer Confidence</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-white uppercase mt-1">
+          Warranty &amp; Return Policy at <span class="brand-gradient-text">TECH WAY</span>
+        </h2>
+        <p class="text-neutral-400 text-sm sm:text-base mt-2">
+          Every imported and brand-new laptop sold by SAMYR EL-MOSTWRYD comes with transparent, written protection.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-[#141414] border border-neutral-800 hover:border-[#E84122]/50 rounded-3xl p-6 transition">
+          <div class="w-14 h-14 rounded-2xl bg-[#E84122]/15 border border-[#E84122]/30 text-[#E84122] flex items-center justify-center text-2xl mb-5">
+            <i class="fa-solid fa-shield-halved"></i>
+          </div>
+          <h3 class="text-xl font-extrabold text-white mb-2">1-Year Full Hardware Warranty</h3>
+          <p class="text-neutral-400 text-sm leading-relaxed">
+            All Grade-A imported laptops and brand-new gaming rigs include a full 12-month hardware warranty covering manufacturing defects and technical malfunctions.
+          </p>
+        </div>
+
+        <div class="bg-[#141414] border border-neutral-800 hover:border-[#F9A825]/50 rounded-3xl p-6 transition">
+          <div class="w-14 h-14 rounded-2xl bg-[#F9A825]/15 border border-[#F9A825]/30 text-[#F9A825] flex items-center justify-center text-2xl mb-5">
+            <i class="fa-solid fa-rotate-left"></i>
+          </div>
+          <h3 class="text-xl font-extrabold text-white mb-2">14-Day Exchange &amp; Return</h3>
+          <p class="text-neutral-400 text-sm leading-relaxed">
+            Test your laptop thoroughly for 14 full days. If you notice any issue or wish to upgrade to another model, enjoy hassle-free exchange or a full refund.
+          </p>
+        </div>
+
+        <div class="bg-[#141414] border border-neutral-800 hover:border-emerald-500/50 rounded-3xl p-6 transition">
+          <div class="w-14 h-14 rounded-2xl bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 flex items-center justify-center text-2xl mb-5">
+            <i class="fa-solid fa-microchip"></i>
+          </div>
+          <h3 class="text-xl font-extrabold text-white mb-2">25-Point Stress &amp; Battery Test</h3>
+          <p class="text-neutral-400 text-sm leading-relaxed">
+            Each device passes strict thermal, GPU, NVMe health, display, and battery diagnostics before insured doorstep delivery anywhere in Egypt.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer & Official Social Media Channels -->
+  <footer id="footer" class="bg-[#050505] pt-14 pb-8 border-t border-neutral-800/90">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 pb-10 border-b border-neutral-800/90">
+        <!-- Brand Column -->
+        <div class="lg:col-span-2">
+          <div class="flex items-center gap-3.5 mb-4">
+            <img
+              src="23854.jpg"
+              alt="SAMYR EL-MOSTWRYD Logo"
+              class="w-16 h-14 rounded-xl object-contain bg-black border border-neutral-800"
+              onerror="this.style.display='none'"
+            />
+            <div>
+              <h3 class="font-display text-2xl font-extrabold text-white uppercase tracking-wide">
+                SAMYR <span class="brand-gradient-text">EL-MOSTWRYD</span>
+              </h3>
+              <p class="text-xs font-bold text-[#F9A825] uppercase tracking-widest">TECH WAY • Laptop Trading</p>
+            </div>
+          </div>
+          <p class="text-neutral-400 text-sm leading-relaxed max-w-md mb-5">
+            Your premier source in Egypt for Grade-A imported business workstations and factory-sealed gaming laptops from 15,000 EGP to 90,000 EGP — backed by a 1-year warranty and 14-day exchange/return policy.
+          </p>
+          <div class="inline-flex items-center gap-2.5 bg-[#141414] border border-neutral-800 px-4 py-2.5 rounded-xl text-sm font-bold text-emerald-400">
+            <i class="fa-brands fa-whatsapp text-lg"></i>
+            <span>Direct WhatsApp Orders:</span>
+            <a href="https://wa.me/201123457185" target="_blank" rel="noopener noreferrer" class="underline hover:text-emerald-300">01123457185</a>
+          </div>
+        </div>
+
+        <!-- Quick Navigation -->
+        <div>
+          <h4 class="text-white font-extrabold text-base uppercase tracking-wider mb-4">Quick Links</h4>
+          <ul class="space-y-2.5 text-sm text-neutral-400">
+            <li><a href="#home" class="hover:text-[#F9A825] transition">Home</a></li>
+            <li><a href="#catalog" onclick="quickFilterCondition('ALL')" class="hover:text-[#F9A825] transition">All Laptops (65 Models)</a></li>
+            <li><a href="#catalog" onclick="quickFilterCondition('Imported (Grade A)')" class="hover:text-[#F9A825] transition">Imported Laptops (Grade A)</a></li>
+            <li><a href="#catalog" onclick="quickFilterCondition('Brand New / Gaming')" class="hover:text-[#F9A825] transition">Brand New &amp; Gaming</a></li>
+            <li><a href="#warranty" class="hover:text-[#F9A825] transition">Warranty &amp; 14-Day Return</a></li>
+          </ul>
+        </div>
+
+        <!-- Social Media Channels -->
+        <div>
+          <h4 class="text-white font-extrabold text-base uppercase tracking-wider mb-4">Follow &amp; Connect</h4>
+          <p class="text-neutral-400 text-xs mb-4">Follow daily arrivals, unboxings, and live benchmark reviews on our official pages:</p>
+          <div class="flex flex-col gap-2.5">
+            <a href="https://wa.me/201123457185" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 px-4 py-2.5 rounded-xl bg-emerald-600/15 hover:bg-emerald-600/25 border border-emerald-500/30 text-emerald-400 text-sm font-bold transition">
+              <i class="fa-brands fa-whatsapp text-lg w-5 text-center"></i>
+              <span>WhatsApp (01123457185)</span>
+            </a>
+
+            <a href="https://www.tiktok.com/@samyrelmostawred?_r=1&_t=ZS-9C2ITEDo4I8" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 px-4 py-2.5 rounded-xl bg-[#141414] hover:bg-neutral-900 border border-neutral-800 hover:border-[#F9A825]/50 text-white text-sm font-bold transition">
+              <i class="fa-brands fa-tiktok text-lg w-5 text-center text-[#F9A825]"></i>
+              <span>TikTok (@samyrelmostawred)</span>
+            </a>
+
+            <a href="https://www.facebook.com/share/1dHG7CN5ud/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 px-4 py-2.5 rounded-xl bg-blue-600/15 hover:bg-blue-600/25 border border-blue-500/30 text-blue-400 text-sm font-bold transition">
+              <i class="fa-brands fa-facebook-f text-lg w-5 text-center"></i>
+              <span>Facebook Official Page</span>
+            </a>
+
+            <a href="https://www.instagram.com/samyrelmostawred?knvt=MXRlN3JxOXVoeTB5ZA==" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 px-4 py-2.5 rounded-xl bg-[#E84122]/15 hover:bg-[#E84122]/25 border border-[#E84122]/30 text-[#FF7043] text-sm font-bold transition">
+              <i class="fa-brands fa-instagram text-lg w-5 text-center"></i>
+              <span>Instagram (@samyrelmostawred)</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-neutral-500">
+        <p>© 2026 <span class="text-neutral-300 font-bold">SAMYR EL-MOSTWRYD — TECH WAY Laptop Trading</span>. All rights reserved.</p>
+        <p>1-Year Full Warranty + 14-Day Exchange &amp; Return Policy.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a
+    href="https://wa.me/201123457185"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat on WhatsApp"
+    class="fixed bottom-5 right-5 z-40 w-14 h-14 rounded-full bg-emerald-500 hover:bg-emerald-400 text-black shadow-2xl shadow-emerald-500/40 flex items-center justify-center text-3xl transition transform hover:scale-110"
+  >
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- Interactive Order Booking Modal -->
+  <div id="orderModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/85 backdrop-blur-sm overflow-y-auto">
+    <div class="bg-[#141414] border border-neutral-700 rounded-3xl max-w-xl w-full p-5 sm:p-7 relative shadow-2xl my-auto">
+      <!-- Close Button -->
+      <button type="button" onclick="closeOrderModal()" class="absolute top-4 right-4 w-9 h-9 rounded-xl bg-neutral-900 hover:bg-[#E84122]/20 hover:text-[#E84122] text-neutral-400 flex items-center justify-center transition">
+        <i class="fa-solid fa-xmark text-lg"></i>
+      </button>
+
+      <!-- Step 1: Order Form -->
+      <div id="orderFormStep">
+        <div class="flex items-center gap-2 text-[#F9A825] text-xs font-bold uppercase tracking-wider mb-1">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span>Laptop Order &amp; Reservation Form</span>
+        </div>
+        <h3 class="font-display text-2xl sm:text-3xl font-extrabold text-white uppercase mb-4">Complete Your Order</h3>
+
+        <!-- Selected Laptop Preview Card -->
+        <div class="bg-[#050505] border border-[#E84122]/40 rounded-2xl p-3.5 mb-5 flex items-center gap-3.5">
+          <img
+            id="modalLaptopImg"
+            src=""
+            alt="Selected Laptop"
+            class="w-20 h-16 rounded-xl object-cover bg-neutral-900 border border-neutral-800 shrink-0"
+          />
+          <div class="flex-1 min-w-0">
+            <span id="modalLaptopCondition" class="inline-block text-[10px] font-extrabold uppercase px-2 py-0.5 rounded-full bg-[#E84122]/20 text-[#F9A825] mb-1">Imported</span>
+            <h4 id="modalLaptopName" class="text-sm sm:text-base font-extrabold text-white truncate">Laptop Model</h4>
+            <p id="modalLaptopSpecs" class="text-xs text-neutral-400 truncate">Specs</p>
+          </div>
+          <div class="text-right shrink-0">
+            <span class="text-[11px] text-neutral-400 block">Total Price</span>
+            <span id="modalLaptopPrice" class="text-base sm:text-lg font-black text-[#F9A825]">0 EGP</span>
+          </div>
+        </div>
+
+        <!-- Customer Details Form -->
+        <form id="customerOrderForm" class="space-y-3.5">
+          <div>
+            <label for="custName" class="block text-xs font-bold text-neutral-300 mb-1">Full Name <span class="text-[#E84122]">*</span></label>
+            <input
+              type="text"
+              id="custName"
+              required
+              placeholder="Enter your full name..."
+              class="w-full bg-[#050505] border border-neutral-800 focus:border-[#F9A825] rounded-xl py-2.5 px-3.5 text-sm text-white placeholder-neutral-500 focus:outline-none"
+            />
+          </div>
+
+          <div>
+            <label for="custAddress" class="block text-xs font-bold text-neutral-300 mb-1">Detailed Delivery Address (Governorate / Area / Street) <span class="text-[#E84122]">*</span></label>
+            <input
+              type="text"
+              id="custAddress"
+              required
+              placeholder="e.g., Cairo - Nasr City - Abbas El-Akkad St., Bldg 12..."
+              class="w-full bg-[#050505] border border-neutral-800 focus:border-[#F9A825] rounded-xl py-2.5 px-3.5 text-sm text-white placeholder-neutral-500 focus:outline-none"
+            />
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label for="custPhone1" class="block text-xs font-bold text-neutral-300 mb-1">Primary Phone (WhatsApp / Calls) <span class="text-[#E84122]">*</span></label>
+              <input
+                type="tel"
+                id="custPhone1"
+                required
+                placeholder="01xxxxxxxxx"
+                class="w-full bg-[#050505] border border-neutral-800 focus:border-[#F9A825] rounded-xl py-2.5 px-3.5 text-sm text-white placeholder-neutral-500 focus:outline-none"
+              />
+            </div>
+
+            <div>
+              <label for="custPhone2" class="block text-xs font-bold text-neutral-300 mb-1">Secondary / Backup Phone <span class="text-[#E84122]">*</span></label>
+              <input
+                type="tel"
+                id="custPhone2"
+                required
+                placeholder="01xxxxxxxxx"
+                class="w-full bg-[#050505] border border-neutral-800 focus:border-[#F9A825] rounded-xl py-2.5 px-3.5 text-sm text-white placeholder-neutral-500 focus:outline-none"
+              />
+            </div>
+          </div>
+
+          <div>
+            <label for="custTime" class="block text-xs font-bold text-neutral-300 mb-1">Preferred Contact / Availability Hours <span class="text-[#E84122]">*</span></label>
+            <select
+              id="custTime"
+              required
+              class="w-full bg-[#050505] border border-neutral-800 focus:border-[#F9A825] rounded-xl py-2.5 px-3.5 text-sm text-white font-semibold focus:outline-none"
+            >
+              <option value="">-- Select your available time window --</option>
+              <option value="11:00 AM – 2:00 PM">11:00 AM – 2:00 PM</option>
+              <option value="2:00 PM – 5:00 PM">2:00 PM – 5:00 PM</option>
+              <option value="5:00 PM – 8:00 PM">5:00 PM – 8:00 PM</option>
+              <option value="8:00 PM – 11:00 PM">8:00 PM – 11:00 PM</option>
+              <option value="Anytime (11:00 AM – 11:00 PM)">Anytime (11:00 AM – 11:00 PM)</option>
+            </select>
+          </div>
+
+          <div class="bg-emerald-500/10 border border-emerald-500/25 rounded-xl px-3 py-2 text-xs text-emerald-400 font-semibold flex items-center gap-2">
+            <i class="fa-solid fa-shield-halved"></i>
+            <span>Includes 1-Year Full Warranty + 14-Day Exchange &amp; Return Policy</span>
+          </div>
+
+          <div id="formErrorMsg" class="hidden text-xs font-bold text-[#FF7043] bg-[#E84122]/15 border border-[#E84122]/40 rounded-xl p-3"></div>
+
+          <button
+            type="submit"
+            class="w-full py-3.5 rounded-2xl brand-gradient-bg text-white font-extrabold text-sm sm:text-base shadow-lg shadow-[#E84122]/25 transition flex items-center justify-center gap-2"
+          >
+            <i class="fa-solid fa-circle-check"></i>
+            <span>Confirm Order Now</span>
+          </button>
+        </form>
+      </div>
+
+      <!-- Step 2: Confirmation Receipt -->
+      <div id="orderSuccessStep" class="hidden text-center py-2">
+        <div class="w-16 h-16 rounded-full bg-emerald-500/20 border border-emerald-500/40 text-emerald-400 flex items-center justify-center text-3xl mx-auto mb-3">
+          <i class="fa-solid fa-check"></i>
+        </div>
+        <h3 class="font-display text-2xl sm:text-3xl font-extrabold text-white uppercase mb-1">Order Registered!</h3>
+        <p class="text-neutral-400 text-sm mb-4">Order Reference: <strong id="orderRefCode" class="text-[#F9A825]">#TW-0000</strong></p>
+
+        <div id="orderSummaryCard" class="bg-[#050505] border border-neutral-800 rounded-2xl p-4 text-left text-xs sm:text-sm space-y-2 mb-5 text-neutral-300">
+          <!-- Populated dynamically -->
+        </div>
+
+        <p class="text-xs text-neutral-400 mb-4">
+          Click below to send your complete order receipt directly to <strong class="text-white">SAMYR EL-MOSTWRYD</strong> on WhatsApp for priority dispatch:
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-3">
+          <a
+            id="sendOrderWhatsAppBtn"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="flex-1 py-3.5 px-4 rounded-2xl bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-sm flex items-center justify-center gap-2 shadow-lg shadow-emerald-600/25 transition"
+          >
+            <i class="fa-brands fa-whatsapp text-xl"></i>
+            <span>Send Order via WhatsApp</span>
+          </a>
+          <button
+            type="button"
+            onclick="closeOrderModal()"
+            class="py-3.5 px-5 rounded-2xl bg-neutral-800 hover:bg-neutral-700 text-neutral-200 font-bold text-sm transition"
+          >
+            Close
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript: Full 65 Laptop Models + Real Product Images + Filters + Pagination + Order Form -->
+  <script>
+    // Curated high-resolution laptop photography categorized by type/brand
+    const PHOTO_POOL = {
+      businessDark: [
+        "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1593642632823-8f785ba67e45?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=800&q=80"
+      ],
+      workstationSilver: [
+        "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1484788984921-03950022c9ef?auto=format&fit=crop&w=800&q=80"
+      ],
+      gamingRgb: [
+        "https://images.unsplash.com/photo-1603302576837-37561b2e2302?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1611078489935-0cb964de46d6?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1629131726692-1accd0c53ce0?auto=format&fit=crop&w=800&q=80"
+      ],
+      macbook: [
+        "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1537498425277-c283d32ef9db?auto=format&fit=crop&w=800&q=80"
+      ]
+    };
+
+    // Complete 65-Model Dataset (15,000 EGP to 90,000 EGP) with random stock quantities
+    const rawLaptops = [
+      // --- TIER 1: 15,000 to 25,000 EGP (20 Models) ---
+      { id: 1, name: "Dell Latitude 5410", brand: "Dell", condition: "Imported (Grade A)", price: 15200, stock: 7, cpu: "Core i5-10310U", ram: "16GB DDR4", storage: "256GB NVMe", gpu: "Intel UHD Graphics", screen: "14\" FHD IPS" },
+      { id: 2, name: "HP EliteBook 840 G7", brand: "HP", condition: "Imported (Grade A)", price: 16500, stock: 5, cpu: "Core i5-10310U", ram: "16GB DDR4", storage: "512GB NVMe", gpu: "Intel UHD Graphics", screen: "14\" FHD IPS" },
+      { id: 3, name: "Lenovo ThinkPad T490", brand: "Lenovo", condition: "Imported (Grade A)", price: 15800, stock: 9, cpu: "Core i7-8665U", ram: "16GB DDR4", storage: "512GB NVMe", gpu: "Intel UHD 620", screen: "14\" FHD IPS" },
+      { id: 4, name: "Dell Latitude 7410", brand: "Dell", condition: "Imported (Grade A)", price: 17900, stock: 4, cpu: "Core i7-10610U", ram: "16GB DDR4", storage: "512GB NVMe", gpu: "Intel UHD Graphics", screen: "14\" FHD Carbon" },
+      { id: 5, name: "Lenovo ThinkPad T14 Gen 1", brand: "Lenovo", condition: "Imported (Grade A)", price: 18500, stock: 6, cpu: "Ryzen 5 PRO 4650U", ram: "16GB DDR4", storage: "512GB NVMe", gpu: "Radeon Vega 6", screen: "14\" FHD IPS" },
+      { id: 6, name: "HP ProBook 450 G8", brand: "HP", condition: "Imported (Grade A)", price: 19200, stock: 8, cpu: "Core i5-1135G7", ram: "16GB DDR4", storage: "512GB NVMe", gpu: "Intel Iris Xe", screen: "15.6\" FHD IPS" },
+      { id: 7, name: "Dell Latitude 5420", brand: "Dell", condition: "Imported (Grade A)", price: 19800, stock: 11, cpu: "Core i5-1145G7", ram: "16GB DDR4", storage: "512GB NVMe", gpu: "Intel Iris Xe", screen: "14\" FHD IPS" },
+      { id: 8, name: "HP EliteBook 840 G8", brand: "HP", condition: "Imported (Grade A)", price: 21500, stock: 3, cpu: "Core i7-1165G7", ram: "16GB DDR4", storage: "512GB NVMe", gpu: "Intel Iris Xe", screen: "14\" FHD IPS" },
+      { id: 9, name: "Lenovo ThinkPad X1 Carbon Gen 8", brand: "Lenovo", condition: "Imported (Grade A)", price: 22900, stock: 2, cpu: "Core i7-10610U", ram: "16GB LPDDR3", storage: "512GB NVMe", gpu: "Intel UHD Graphics", screen: "14\" FHD UltraLight" },
+      { id: 10, name: "HP ZBook Firefly 14 G7", brand: "HP", condition: "Imported (Grade A)", price: 23500, stock: 5, cpu: "Core i7-10610U", ram: "16GB DDR4", storage: "512GB NVMe", gpu: "NVIDIA Quadro P520 4GB", screen: "14\" FHD IPS" },
+      { id: 11, name: "Dell Precision 3551", brand: "Dell", condition: "Imported (Grade A)", price: 24200, stock: 4, cpu: "Core i7-10750H", ram: "16GB DDR4", storage: "512GB NVMe", gpu: "NVIDIA Quadro P620 4GB", screen: "15.6\" FHD IPS" },
+      { id: 12, name: "Dell Latitude 7420", brand: "Dell", condition: "Imported (Grade A)", price: 22400, stock: 7, cpu: "Core i7-1185G7", ram: "16GB DDR4", storage: "512GB NVMe", gpu: "Intel Iris Xe", screen: "14\" FHD Touch" },
+      { id: 13, name: "Lenovo ThinkPad T14s Gen 2", brand: "Lenovo", condition: "Imported (Grade A)", price: 23800, stock: 6, cpu: "Core i7-1165G7", ram: "16GB LPDDR4x", storage: "512GB NVMe", gpu: "Intel Iris Xe", screen: "14\" FHD IPS" },
+      { id: 14, name: "HP ZBook 15 G6 Workstation", brand: "HP", condition: "Imported (Grade A)", price: 24900, stock: 3, cpu: "Core i7-9850H", ram: "32GB DDR4", storage: "512GB NVMe", gpu: "NVIDIA Quadro T1000 4GB", screen: "15.6\" FHD IPS" },
+      { id: 15, name: "ASUS VivoBook 15 OLED", brand: "ASUS", condition: "Brand New / Gaming", price: 21900, stock: 10, cpu: "Core i5-1235U", ram: "8GB DDR4", storage: "512GB NVMe", gpu: "Intel Iris Xe", screen: "15.6\" FHD OLED" },
+      { id: 16, name: "Lenovo IdeaPad Slim 3", brand: "Lenovo", condition: "Brand New / Gaming", price: 20500, stock: 12, cpu: "Core i5-12450H", ram: "8GB LPDDR5", storage: "512GB NVMe", gpu: "Intel UHD Graphics", screen: "15.6\" FHD" },
+      { id: 17, name: "Acer Aspire 5 A515", brand: "Acer", condition: "Brand New / Gaming", price: 23400, stock: 6, cpu: "Core i5-12450H", ram: "16GB DDR4", storage: "512GB NVMe", gpu: "RTX 2050 4GB", screen: "15.6\" FHD IPS" },
+      { id: 18, name: "Dell Inspiron 15 3520", brand: "Dell", condition: "Brand New / Gaming", price: 22800, stock: 8, cpu: "Core i5-1235U", ram: "16GB DDR4", storage: "512GB NVMe", gpu: "Intel Iris Xe", screen: "15.6\" FHD 120Hz" },
+      { id: 19, name: "HP 15s-fq5000", brand: "HP", condition: "Brand New / Gaming", price: 19900, stock: 9, cpu: "Core i5-1235U", ram: "8GB DDR4", storage: "512GB NVMe", gpu: "Intel Iris Xe", screen: "15.6\" FHD" },
+      { id: 20, name: "Lenovo ThinkPad L14 Gen 2", brand: "Lenovo", condition: "Imported (Grade A)", price: 17400, stock: 5, cpu: "Core i5-1135G7", ram: "16GB DDR4", storage: "256GB NVMe", gpu: "Intel Iris Xe", screen: "14\" FHD IPS" },
+
+      // --- TIER 2: 25,001 to 45,000 EGP (20 Models) ---
+      { id: 21, name: "Dell Precision 5550", brand: "Dell", condition: "Imported (Grade A)", price: 32500, stock: 4, cpu: "Core i7-10850H", ram: "32GB DDR4", storage: "512GB NVMe", gpu: "NVIDIA Quadro T2000 4GB", screen: "15.6\" FHD+ InfinityEdge" },
+      { id: 22, name: "Dell Precision 7550", brand: "Dell", condition: "Imported (Grade A)", price: 34900, stock: 3, cpu: "Core i7-10850H", ram: "32GB DDR4", storage: "1TB NVMe", gpu: "NVIDIA Quadro RTX 3000 6GB", screen: "15.6\" FHD IPS" },
+      { id: 23, name: "HP ZBook Fury 15 G7", brand: "HP", condition: "Imported (Grade A)", price: 33800, stock: 5, cpu: "Core i7-10850H", ram: "32GB DDR4", storage: "512GB NVMe", gpu: "NVIDIA Quadro T2000 4GB", screen: "15.6\" FHD IPS" },
+      { id: 24, name: "HP ZBook Fury 15 G8", brand: "HP", condition: "Imported (Grade A)", price: 39500, stock: 2, cpu: "Core i7-11850H", ram: "32GB DDR4", storage: "1TB NVMe", gpu: "NVIDIA RTX A2000 4GB", screen: "15.6\" FHD IPS" },
+      { id: 25, name: "Lenovo ThinkPad P15 Gen 1", brand: "Lenovo", condition: "Imported (Grade A)", price: 31900, stock: 4, cpu: "Core i7-10750H", ram: "32GB DDR4", storage: "512GB NVMe", gpu: "NVIDIA Quadro T2000 4GB", screen: "15.6\" FHD IPS" },
+      { id: 26, name: "Lenovo ThinkPad P1 Gen 3", brand: "Lenovo", condition: "Imported (Grade A)", price: 35500, stock: 3, cpu: "Core i7-10850H", ram: "32GB DDR4", storage: "1TB NVMe", gpu: "NVIDIA Quadro T2000 4GB", screen: "15.6\" FHD HDR" },
+      { id: 27, name: "Dell Precision 5560", brand: "Dell", condition: "Imported (Grade A)", price: 41000, stock: 3, cpu: "Core i7-11850H", ram: "32GB DDR4", storage: "1TB NVMe", gpu: "NVIDIA RTX A2000 4GB", screen: "15.6\" FHD+ 500nits" },
+      { id: 28, name: "Lenovo IdeaPad Gaming 3", brand: "Lenovo", condition: "Brand New / Gaming", price: 29500, stock: 8, cpu: "Ryzen 5 7535HS", ram: "16GB DDR5", storage: "512GB NVMe", gpu: "RTX 2050 4GB", screen: "15.6\" FHD 120Hz" },
+      { id: 29, name: "HP Victus 15-fa0031dx", brand: "HP", condition: "Brand New / Gaming", price: 31200, stock: 7, cpu: "Core i5-12450H", ram: "16GB DDR4", storage: "512GB NVMe", gpu: "GTX 1650 4GB", screen: "15.6\" FHD 144Hz" },
+      { id: 30, name: "HP Victus 15-fb1013dx", brand: "HP", condition: "Brand New / Gaming", price: 34500, stock: 6, cpu: "Ryzen 5 7535HS", ram: "16GB DDR5", storage: "512GB NVMe", gpu: "RTX 2050 4GB", screen: "15.6\" FHD 144Hz" },
+      { id: 31, name: "ASUS TUF Gaming A15 FA506", brand: "ASUS", condition: "Brand New / Gaming", price: 35900, stock: 9, cpu: "Ryzen 5 7535HS", ram: "16GB DDR5", storage: "512GB NVMe", gpu: "RTX 3050 4GB", screen: "15.6\" FHD 144Hz" },
+      { id: 32, name: "ASUS TUF Gaming F15 FX507", brand: "ASUS", condition: "Brand New / Gaming", price: 38900, stock: 5, cpu: "Core i5-12500H", ram: "16GB DDR4", storage: "512GB NVMe", gpu: "RTX 3050 4GB", screen: "15.6\" FHD 144Hz" },
+      { id: 33, name: "Acer Nitro 5 AN515-58", brand: "Acer", condition: "Brand New / Gaming", price: 37500, stock: 6, cpu: "Core i5-12500H", ram: "16GB DDR4", storage: "512GB NVMe", gpu: "RTX 3050 4GB", screen: "15.6\" FHD 144Hz" },
+      { id: 34, name: "MSI Thin GF63 12VE", brand: "MSI", condition: "Brand New / Gaming", price: 39800, stock: 4, cpu: "Core i5-12450H", ram: "16GB DDR4", storage: "512GB NVMe", gpu: "RTX 4050 6GB", screen: "15.6\" FHD 144Hz" },
+      { id: 35, name: "Lenovo LOQ 15IAX9", brand: "Lenovo", condition: "Brand New / Gaming", price: 41500, stock: 7, cpu: "Core i5-12450HX", ram: "16GB DDR5", storage: "512GB NVMe", gpu: "RTX 3050 6GB", screen: "15.6\" FHD 144Hz" },
+      { id: 36, name: "HP Victus 16-r0055nia", brand: "HP", condition: "Brand New / Gaming", price: 43900, stock: 5, cpu: "Core i5-13500H", ram: "16GB DDR5", storage: "512GB NVMe", gpu: "RTX 4050 6GB", screen: "16.1\" FHD 144Hz" },
+      { id: 37, name: "Dell G15 5520 Gaming", brand: "Dell", condition: "Brand New / Gaming", price: 38200, stock: 4, cpu: "Core i5-12500H", ram: "16GB DDR5", storage: "512GB NVMe", gpu: "RTX 3050 4GB", screen: "15.6\" FHD 120Hz" },
+      { id: 38, name: "Acer Nitro V 15 ANV15", brand: "Acer", condition: "Brand New / Gaming", price: 42800, stock: 6, cpu: "Core i5-13420H", ram: "16GB DDR5", storage: "512GB NVMe", gpu: "RTX 4050 6GB", screen: "15.6\" FHD 144Hz" },
+      { id: 39, name: "Apple MacBook Air M1 2020", brand: "Apple", condition: "Imported (Grade A)", price: 31500, stock: 3, cpu: "Apple M1 8-Core", ram: "8GB Unified", storage: "256GB SSD", gpu: "7-Core Apple GPU", screen: "13.3\" Retina" },
+      { id: 40, name: "Dell XPS 13 9310", brand: "Dell", condition: "Imported (Grade A)", price: 28900, stock: 2, cpu: "Core i7-1185G7", ram: "16GB LPDDR4x", storage: "512GB NVMe", gpu: "Intel Iris Xe", screen: "13.4\" FHD+ InfinityEdge" },
+
+      // --- TIER 3: 45,001 to 68,000 EGP (15 Models) ---
+      { id: 41, name: "Lenovo LOQ 15IRX9", brand: "Lenovo", condition: "Brand New / Gaming", price: 48500, stock: 8, cpu: "Core i7-13650HX", ram: "16GB DDR5", storage: "512GB NVMe", gpu: "RTX 4050 6GB", screen: "15.6\" FHD 144Hz" },
+      { id: 42, name: "Lenovo LOQ 15IRX9 RTX 4060", brand: "Lenovo", condition: "Brand New / Gaming", price: 54900, stock: 6, cpu: "Core i7-13650HX", ram: "16GB DDR5", storage: "1TB NVMe", gpu: "RTX 4060 8GB", screen: "15.6\" FHD 144Hz" },
+      { id: 43, name: "ASUS TUF Gaming F15 RTX 4060", brand: "ASUS", condition: "Brand New / Gaming", price: 53500, stock: 5, cpu: "Core i7-12700H", ram: "16GB DDR4", storage: "512GB NVMe", gpu: "RTX 4060 8GB", screen: "15.6\" FHD 144Hz" },
+      { id: 44, name: "ASUS TUF Gaming A15 FA507NV", brand: "ASUS", condition: "Brand New / Gaming", price: 55800, stock: 4, cpu: "Ryzen 7 7735HS", ram: "16GB DDR5", storage: "1TB NVMe", gpu: "RTX 4060 8GB", screen: "15.6\" FHD 144Hz" },
+      { id: 45, name: "HP Victus 16-s0023dx", brand: "HP", condition: "Brand New / Gaming", price: 52000, stock: 7, cpu: "Ryzen 7 7840HS", ram: "16GB DDR5", storage: "512GB NVMe", gpu: "RTX 4060 8GB", screen: "16.1\" FHD 144Hz" },
+      { id: 46, name: "Dell G15 5530 Gaming", brand: "Dell", condition: "Brand New / Gaming", price: 56900, stock: 5, cpu: "Core i7-13650HX", ram: "16GB DDR5", storage: "1TB NVMe", gpu: "RTX 4060 8GB", screen: "15.6\" FHD 165Hz" },
+      { id: 47, name: "MSI Katana 15 B13VFK", brand: "MSI", condition: "Brand New / Gaming", price: 57500, stock: 4, cpu: "Core i7-13620H", ram: "16GB DDR5", storage: "1TB NVMe", gpu: "RTX 4060 8GB", screen: "15.6\" FHD 144Hz" },
+      { id: 48, name: "Lenovo Legion Slim 5 16APH8", brand: "Lenovo", condition: "Brand New / Gaming", price: 61500, stock: 3, cpu: "Ryzen 7 7840HS", ram: "16GB DDR5", storage: "1TB NVMe", gpu: "RTX 4060 8GB", screen: "16\" WQXGA 165Hz" },
+      { id: 49, name: "HP Omen 16-wd0013dx", brand: "HP", condition: "Brand New / Gaming", price: 59900, stock: 4, cpu: "Core i7-13620H", ram: "16GB DDR5", storage: "1TB NVMe", gpu: "RTX 4060 8GB", screen: "16.1\" FHD 165Hz" },
+      { id: 50, name: "Acer Predator Helios Neo 16", brand: "Acer", condition: "Brand New / Gaming", price: 64500, stock: 3, cpu: "Core i7-13700HX", ram: "16GB DDR5", storage: "1TB NVMe", gpu: "RTX 4060 8GB", screen: "16\" WUXGA 165Hz" },
+      { id: 51, name: "Apple MacBook Air 13 M2", brand: "Apple", condition: "Brand New / Gaming", price: 49500, stock: 5, cpu: "Apple M2 8-Core", ram: "8GB Unified", storage: "256GB SSD", gpu: "8-Core Apple GPU", screen: "13.6\" Liquid Retina" },
+      { id: 52, name: "Apple MacBook Air 15 M2", brand: "Apple", condition: "Brand New / Gaming", price: 58900, stock: 3, cpu: "Apple M2 8-Core", ram: "8GB Unified", storage: "256GB SSD", gpu: "10-Core Apple GPU", screen: "15.3\" Liquid Retina" },
+      { id: 53, name: "Dell Precision 7760", brand: "Dell", condition: "Imported (Grade A)", price: 47500, stock: 2, cpu: "Core i9-11950H", ram: "64GB DDR4", storage: "1TB NVMe", gpu: "NVIDIA RTX A3000 6GB", screen: "17.3\" FHD IPS" },
+      { id: 54, name: "HP ZBook Studio 15 G8", brand: "HP", condition: "Imported (Grade A)", price: 46200, stock: 2, cpu: "Core i7-11800H", ram: "32GB DDR4", storage: "1TB NVMe", gpu: "NVIDIA RTX 3070 8GB", screen: "15.6\" 4K DreamColor" },
+      { id: 55, name: "ASUS ROG Zephyrus G14", brand: "ASUS", condition: "Brand New / Gaming", price: 66800, stock: 2, cpu: "Ryzen 9 7940HS", ram: "16GB DDR5", storage: "1TB NVMe", gpu: "RTX 4060 8GB", screen: "14\" QHD+ 165Hz" },
+
+      // --- TIER 4: 68,001 to 90,000 EGP (10 Models) ---
+      { id: 56, name: "Lenovo Legion Pro 5 16IRX8", brand: "Lenovo", condition: "Brand New / Gaming", price: 71500, stock: 4, cpu: "Core i7-13700HX", ram: "16GB DDR5", storage: "1TB NVMe", gpu: "RTX 4070 8GB", screen: "16\" WQXGA 240Hz" },
+      { id: 57, name: "ASUS ROG Strix G16 G614JI", brand: "ASUS", condition: "Brand New / Gaming", price: 74900, stock: 3, cpu: "Core i7-13650HX", ram: "16GB DDR5", storage: "1TB NVMe", gpu: "RTX 4070 8GB", screen: "16\" FHD+ 165Hz" },
+      { id: 58, name: "HP Omen 16-wf0083dx", brand: "HP", condition: "Brand New / Gaming", price: 72800, stock: 3, cpu: "Core i9-13900HX", ram: "16GB DDR5", storage: "1TB NVMe", gpu: "RTX 4060 8GB", screen: "16.1\" QHD 240Hz" },
+      { id: 59, name: "MSI Pulse 15 B13VGK", brand: "MSI", condition: "Brand New / Gaming", price: 73500, stock: 2, cpu: "Core i7-13700H", ram: "32GB DDR5", storage: "1TB NVMe", gpu: "RTX 4070 8GB", screen: "15.6\" QHD 165Hz" },
+      { id: 60, name: "Acer Predator Helios Neo 16 i9", brand: "Acer", condition: "Brand New / Gaming", price: 76500, stock: 3, cpu: "Core i9-13900HX", ram: "16GB DDR5", storage: "1TB NVMe", gpu: "RTX 4070 8GB", screen: "16\" WQXGA 165Hz" },
+      { id: 61, name: "Dell Alienware m16 R1", brand: "Dell", condition: "Brand New / Gaming", price: 82900, stock: 2, cpu: "Core i7-13700HX", ram: "16GB DDR5", storage: "1TB NVMe", gpu: "RTX 4070 8GB", screen: "16\" QHD+ 165Hz" },
+      { id: 62, name: "Lenovo Legion Pro 5i Gen 9", brand: "Lenovo", condition: "Brand New / Gaming", price: 84500, stock: 3, cpu: "Core i9-14900HX", ram: "32GB DDR5", storage: "1TB NVMe", gpu: "RTX 4070 8GB", screen: "16\" WQXGA 240Hz" },
+      { id: 63, name: "ASUS ROG Strix G16 i9", brand: "ASUS", condition: "Brand New / Gaming", price: 86900, stock: 2, cpu: "Core i9-13980HX", ram: "32GB DDR5", storage: "1TB NVMe", gpu: "RTX 4070 8GB", screen: "16\" QHD+ 240Hz" },
+      { id: 64, name: "MSI Vector GP68 HX 13VG", brand: "MSI", condition: "Brand New / Gaming", price: 88500, stock: 1, cpu: "Core i9-13950HX", ram: "32GB DDR5", storage: "1TB NVMe", gpu: "RTX 4070 8GB", screen: "16\" QHD+ 240Hz" },
+      { id: 65, name: "Apple MacBook Pro 14 M3", brand: "Apple", condition: "Brand New / Gaming", price: 89900, stock: 2, cpu: "Apple M3 8-Core", ram: "16GB Unified", storage: "512GB SSD", gpu: "10-Core Apple GPU", screen: "14.2\" Liquid Retina XDR" }
+    ];
+
+    // Attach authentic laptop product images deterministically per model
+    const laptopsData = rawLaptops.map((item, idx) => {
+      let pool = PHOTO_POOL.businessDark;
+      if (item.brand === "Apple") {
+        pool = PHOTO_POOL.macbook;
+      } else if (item.gpu.includes("RTX") || item.gpu.includes("GTX") || item.condition === "Brand New / Gaming") {
+        pool = item.price >= 29000 ? PHOTO_POOL.gamingRgb : PHOTO_POOL.workstationSilver;
+      } else if (item.name.includes("Precision") || item.name.includes("ZBook") || item.name.includes("XPS") || item.name.includes("EliteBook")) {
+        pool = PHOTO_POOL.workstationSilver;
+      }
+      return {
+        ...item,
+        image: pool[idx % pool.length]
+      };
+    });
+
+    // App State
+    let state = {
+      condition: 'ALL',
+      brand: 'ALL',
+      maxPrice: 90000,
+      searchQuery: '',
+      sortBy: 'default',
+      currentPage: 1,
+      itemsPerPage: 12,
+      selectedLaptop: null
+    };
+
+    const STORE_WHATSAPP = "201123457185";
+
+    // DOM Elements
+    const productsGrid = document.getElementById('productsGrid');
+    const paginationContainer = document.getElementById('paginationContainer');
+    const visibleCountEl = document.getElementById('visibleCount');
+    const emptyStateEl = document.getElementById('emptyState');
+    const maxPriceRange = document.getElementById('maxPriceRange');
+    const maxPriceLabel = document.getElementById('maxPriceLabel');
+    const brandSelect = document.getElementById('brandSelect');
+    const sortSelect = document.getElementById('sortSelect');
+    const catalogSearchInput = document.getElementById('catalogSearchInput');
+    const navSearchInput = document.getElementById('navSearchInput');
+    const resetFiltersBtn = document.getElementById('resetFiltersBtn');
+    const condButtons = document.querySelectorAll('.cond-btn');
+
+    function formatPrice(num) {
+      return num.toLocaleString('en-US') + ' EGP';
+    }
+
+    // Fallback image generator if offline
+    function getFallbackImageUrl(brand, name) {
+      const label = encodeURIComponent(`${brand} - ${name}`);
+      return `https://placehold.co/800x500/0D0D0D/F9A825?text=${label}`;
+    }
+
+    // Filter & Sort Logic
+    function getFilteredLaptops() {
+      let filtered = laptopsData.filter(item => {
+        const matchCond = state.condition === 'ALL' || item.condition === state.condition;
+        const matchBrand = state.brand === 'ALL' || item.brand.toLowerCase() === state.brand.toLowerCase();
+        const matchPrice = item.price <= state.maxPrice;
+
+        const q = state.searchQuery.trim().toLowerCase();
+        const matchQuery = !q ||
+          item.name.toLowerCase().includes(q) ||
+          item.brand.toLowerCase().includes(q) ||
+          item.cpu.toLowerCase().includes(q) ||
+          item.gpu.toLowerCase().includes(q) ||
+          item.ram.toLowerCase().includes(q) ||
+          item.condition.toLowerCase().includes(q);
+
+        return matchCond && matchBrand && matchPrice && matchQuery;
+      });
+
+      if (state.sortBy === 'price-asc') {
+        filtered.sort((a, b) => a.price - b.price);
+      } else if (state.sortBy === 'price-desc') {
+        filtered.sort((a, b) => b.price - a.price);
+      } else if (state.sortBy === 'stock-desc') {
+        filtered.sort((a, b) => b.stock - a.stock);
+      }
+
+      return filtered;
+    }
+
+    // Render Products & Pagination
+    function renderCatalog() {
+      const filtered = getFilteredLaptops();
+      visibleCountEl.textContent = filtered.length;
+
+      if (filtered.length === 0) {
+        productsGrid.innerHTML = '';
+        paginationContainer.innerHTML = '';
+        emptyStateEl.classList.remove('hidden');
+        return;
+      }
+
+      emptyStateEl.classList.add('hidden');
+
+      const totalPages = Math.ceil(filtered.length / state.itemsPerPage);
+      if (state.currentPage > totalPages) state.currentPage = 1;
+
+      const startIdx = (state.currentPage - 1) * state.itemsPerPage;
+      const paginatedItems = filtered.slice(startIdx, startIdx + state.itemsPerPage);
+
+      productsGrid.innerHTML = paginatedItems.map(laptop => {
+        const isImported = laptop.condition === 'Imported (Grade A)';
+        const condBadgeClass = isImported
+          ? 'bg-black/80 text-[#F9A825] border-[#F9A825]/40'
+          : 'bg-[#E84122]/90 text-white border-[#FF7043]/60';
+
+        const stockText = laptop.stock === 1 ? 'Only 1 Left!' : `In Stock: ${laptop.stock} units`;
+        const stockBadgeClass = laptop.stock <= 2
+          ? 'bg-black/85 text-[#FF7043] border-[#E84122]/50'
+          : 'bg-black/85 text-emerald-400 border-emerald-500/40';
+
+        const waText = encodeURIComponent(
+          `Hello SAMYR EL-MOSTWRYD (TECH WAY), I would like to inquire/order:\n` +
+          `• Model: ${laptop.name}\n` +
+          `• Condition: ${laptop.condition}\n` +
+          `• Price: ${formatPrice(laptop.price)}`
+        );
+
+        const fallbackUrl = getFallbackImageUrl(laptop.brand, laptop.name);
+
+        return `
+          <article class="group bg-[#141414] border border-neutral-800 brand-border-glow rounded-3xl overflow-hidden flex flex-col justify-between transition-all duration-300">
+            <div>
+              <!-- Product Photo + Badges -->
+              <div class="relative h-48 bg-black overflow-hidden border-b border-neutral-800/90">
+                <img
+                  src="${laptop.image}"
+                  alt="${laptop.name}"
+                  loading="lazy"
+                  onerror="this.onerror=null; this.src='${fallbackUrl}';"
+                  class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 opacity-95 group-hover:opacity-100"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-[#141414] via-transparent to-black/40"></div>
+
+                <!-- Top Left Condition Badge -->
+                <span class="absolute top-3 left-3 text-[11px] font-extrabold px-2.5 py-1 rounded-full border backdrop-blur-md ${condBadgeClass}">
+                  ${isImported ? 'Imported • Grade A' : 'Brand New / Gaming'}
+                </span>
+
+                <!-- Top Right Brand Pill -->
+                <span class="absolute top-3 right-3 text-[11px] font-black uppercase tracking-wider px-2.5 py-0.5 rounded-md bg-black/80 border border-neutral-700 text-neutral-200 backdrop-blur-md">
+                  ${laptop.brand}
+                </span>
+
+                <!-- Bottom Left Stock Badge -->
+                <span class="absolute bottom-2.5 left-3 text-[11px] font-bold px-2.5 py-0.5 rounded-full border backdrop-blur-md ${stockBadgeClass}">
+                  <i class="fa-solid fa-box-open mr-1"></i>${stockText}
+                </span>
+              </div>
+
+              <!-- Card Specs Content -->
+              <div class="p-4 sm:p-5">
+                <h3 class="text-base sm:text-lg font-extrabold text-white group-hover:text-[#F9A825] transition line-clamp-1" title="${laptop.name}">
+                  ${laptop.name}
+                </h3>
+
+                <ul class="mt-3 space-y-1.5 text-xs text-neutral-300">
+                  <li class="flex items-center gap-2">
+                    <i class="fa-solid fa-microchip text-[#E84122] w-4 text-center"></i>
+                    <span class="truncate">${laptop.cpu}</span>
+                  </li>
+                  <li class="flex items-center gap-2">
+                    <i class="fa-solid fa-memory text-[#F9A825] w-4 text-center"></i>
+                    <span>${laptop.ram} • ${laptop.storage}</span>
+                  </li>
+                  <li class="flex items-center gap-2">
+                    <i class="fa-solid fa-display text-[#FF7043] w-4 text-center"></i>
+                    <span class="truncate">${laptop.gpu}</span>
+                  </li>
+                  <li class="flex items-center gap-2">
+                    <i class="fa-solid fa-expand text-neutral-400 w-4 text-center"></i>
+                    <span>${laptop.screen}</span>
+                  </li>
+                </ul>
+
+                <!-- Warranty Strip -->
+                <div class="mt-3.5 pt-2.5 border-t border-neutral-800/90 flex items-center gap-1.5 text-[11px] font-bold text-emerald-400">
+                  <i class="fa-solid fa-shield-halved"></i>
+                  <span>1-Year Warranty + 14-Day Return</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Price & Order Actions -->
+            <div class="px-4 sm:px-5 pb-5 pt-1">
+              <div class="flex items-baseline justify-between mb-3">
+                <span class="text-xs text-neutral-400 font-semibold">Price:</span>
+                <span class="font-display text-2xl font-extrabold text-white">${formatPrice(laptop.price)}</span>
+              </div>
+
+              <div class="grid grid-cols-5 gap-2">
+                <button
+                  type="button"
+                  onclick="openOrderModal(${laptop.id})"
+                  class="col-span-3 py-2.5 px-3 rounded-xl brand-gradient-bg text-white font-extrabold text-xs sm:text-sm transition flex items-center justify-center gap-1.5 shadow-md shadow-[#E84122]/20"
+                >
+                  <i class="fa-solid fa-bag-shopping"></i>
+                  <span>Order Now</span>
+                </button>
+                <a
+                  href="https://wa.me/${STORE_WHATSAPP}?text=${waText}"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="col-span-2 py-2.5 px-2 rounded-xl bg-emerald-600/15 hover:bg-emerald-600 text-emerald-400 hover:text-white border border-emerald-500/30 font-bold text-xs transition flex items-center justify-center gap-1"
+                  title="Direct WhatsApp Inquiry"
+                >
+                  <i class="fa-brands fa-whatsapp text-base"></i>
+                  <span>WhatsApp</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      renderPagination(totalPages);
+    }
+
+    // Render Pagination Buttons
+    function renderPagination(totalPages) {
+      if (totalPages <= 1) {
+        paginationContainer.innerHTML = '';
+        return;
+      }
+
+      let html = '';
+      for (let i = 1; i <= totalPages; i++) {
+        const activeClass = i === state.currentPage
+          ? 'brand-gradient-bg text-white font-black shadow-lg shadow-[#E84122]/30'
+          : 'bg-[#141414] border border-neutral-800 text-neutral-300 hover:border-[#F9A825] hover:text-white font-bold';
+        html += `
+          <button
+            type="button"
+            onclick="goToPage(${i})"
+            class="w-10 h-10 rounded-xl text-sm transition ${activeClass}"
+          >
+            ${i}
+          </button>
+        `;
+      }
+      paginationContainer.innerHTML = html;
+    }
+
+    function goToPage(page) {
+      state.currentPage = page;
+      renderCatalog();
+      document.getElementById('catalog').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    // Condition Tab Filter
+    condButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        condButtons.forEach(b => {
+          b.classList.remove('brand-gradient-bg', 'text-white', 'font-extrabold');
+          b.classList.add('text-neutral-400', 'font-bold');
+        });
+        btn.classList.add('brand-gradient-bg', 'text-white', 'font-extrabold');
+        btn.classList.remove('text-neutral-400', 'font-bold');
+
+        state.condition = btn.getAttribute('data-cond');
+        state.currentPage = 1;
+        renderCatalog();
+      });
+    });
+
+    function quickFilterCondition(cond) {
+      state.condition = cond;
+      state.currentPage = 1;
+      condButtons.forEach(b => {
+        if (b.getAttribute('data-cond') === cond) {
+          b.classList.add('brand-gradient-bg', 'text-white', 'font-extrabold');
+          b.classList.remove('text-neutral-400', 'font-bold');
+        } else {
+          b.classList.remove('brand-gradient-bg', 'text-white', 'font-extrabold');
+          b.classList.add('text-neutral-400', 'font-bold');
+        }
+      });
+      renderCatalog();
+    }
+
+    // Brand Filter
+    brandSelect.addEventListener('change', (e) => {
+      state.brand = e.target.value;
+      state.currentPage = 1;
+      renderCatalog();
+    });
+
+    // Price Range Slider
+    maxPriceRange.addEventListener('input', (e) => {
+      state.maxPrice = Number(e.target.value);
+      maxPriceLabel.textContent = formatPrice(state.maxPrice);
+      state.currentPage = 1;
+      renderCatalog();
+    });
+
+    // Sort Selector
+    sortSelect.addEventListener('change', (e) => {
+      state.sortBy = e.target.value;
+      state.currentPage = 1;
+      renderCatalog();
+    });
+
+    // Synced Search Inputs
+    function handleSearch(val) {
+      state.searchQuery = val;
+      catalogSearchInput.value = val;
+      navSearchInput.value = val;
+      state.currentPage = 1;
+      renderCatalog();
+    }
+
+    catalogSearchInput.addEventListener('input', (e) => handleSearch(e.target.value));
+    navSearchInput.addEventListener('input', (e) => {
+      handleSearch(e.target.value);
+      if (window.scrollY < 350 && e.target.value.trim().length > 1) {
+        document.getElementById('catalog').scrollIntoView({ behavior: 'smooth' });
+      }
+    });
+
+    // Reset Filters
+    function resetAllFilters() {
+      state.condition = 'ALL';
+      state.brand = 'ALL';
+      state.maxPrice = 90000;
+      state.searchQuery = '';
+      state.sortBy = 'default';
+      state.currentPage = 1;
+
+      brandSelect.value = 'ALL';
+      maxPriceRange.value = 90000;
+      maxPriceLabel.textContent = '90,000 EGP';
+      sortSelect.value = 'default';
+      catalogSearchInput.value = '';
+      navSearchInput.value = '';
+
+      quickFilterCondition('ALL');
+    }
+
+    resetFiltersBtn.addEventListener('click', resetAllFilters);
+
+    // --- Interactive Order Modal Logic ---
+    const orderModal = document.getElementById('orderModal');
+    const orderFormStep = document.getElementById('orderFormStep');
+    const orderSuccessStep = document.getElementById('orderSuccessStep');
+    const customerOrderForm = document.getElementById('customerOrderForm');
+    const formErrorMsg = document.getElementById('formErrorMsg');
+
+    function openOrderModal(laptopId) {
+      const laptop = laptopsData.find(item => item.id === laptopId);
+      if (!laptop) return;
+
+      state.selectedLaptop = laptop;
+
+      const modalImg = document.getElementById('modalLaptopImg');
+      modalImg.src = laptop.image;
+      modalImg.onerror = () => { modalImg.src = getFallbackImageUrl(laptop.brand, laptop.name); };
+
+      document.getElementById('modalLaptopCondition').textContent = laptop.condition;
+      document.getElementById('modalLaptopName').textContent = laptop.name;
+      document.getElementById('modalLaptopSpecs').textContent = `${laptop.cpu} • ${laptop.ram} • ${laptop.storage} • ${laptop.gpu}`;
+      document.getElementById('modalLaptopPrice').textContent = formatPrice(laptop.price);
+
+      formErrorMsg.classList.add('hidden');
+      orderFormStep.classList.remove('hidden');
+      orderSuccessStep.classList.add('hidden');
+
+      orderModal.classList.remove('hidden');
+      orderModal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeOrderModal() {
+      orderModal.classList.add('hidden');
+      orderModal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    orderModal.addEventListener('click', (e) => {
+      if (e.target === orderModal) closeOrderModal();
+    });
+
+    // Form Submission Handler
+    customerOrderForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      if (!state.selectedLaptop) return;
+
+      const name = document.getElementById('custName').value.trim();
+      const address = document.getElementById('custAddress').value.trim();
+      const phone1 = document.getElementById('custPhone1').value.trim();
+      const phone2 = document.getElementById('custPhone2').value.trim();
+      const availableTime = document.getElementById('custTime').value;
+
+      if (!name || !address || !phone1 || !phone2 || !availableTime) {
+        formErrorMsg.textContent = 'Please complete all required fields (Full Name, Address, Two Phone Numbers, and Availability Window).';
+        formErrorMsg.classList.remove('hidden');
+        return;
+      }
+
+      if (phone1.length < 10 || phone2.length < 10) {
+        formErrorMsg.textContent = 'Please enter valid 11-digit phone numbers.';
+        formErrorMsg.classList.remove('hidden');
+        return;
+      }
+
+      formErrorMsg.classList.add('hidden');
+
+      const orderCode = 'TW-' + Math.floor(1000 + Math.random() * 9000);
+      const laptop = state.selectedLaptop;
+
+      document.getElementById('orderRefCode').textContent = `#${orderCode}`;
+      document.getElementById('orderSummaryCard').innerHTML = `
+        <p><strong class="text-white">Laptop Model:</strong> <span class="text-[#F9A825] font-bold">${laptop.name}</span> (${laptop.condition})</p>
+        <p><strong class="text-white">Total Price:</strong> <span class="text-emerald-400 font-bold">${formatPrice(laptop.price)}</span> (1-Year Warranty + 14-Day Return)</p>
+        <hr class="border-neutral-800 my-2"/>
+        <p><strong class="text-white">Customer Name:</strong> ${name}</p>
+        <p><strong class="text-white">Delivery Address:</strong> ${address}</p>
+        <p><strong class="text-white">Primary Phone:</strong> ${phone1}</p>
+        <p><strong class="text-white">Backup Phone:</strong> ${phone2}</p>
+        <p><strong class="text-white">Preferred Contact Hours:</strong> ${availableTime}</p>
+      `;
+
+      const whatsappMessage = encodeURIComponent(
+        `New Order — SAMYR EL-MOSTWRYD (TECH WAY Laptop Trading)\n` +
+        `Order Ref: #${orderCode}\n` +
+        `----------------------------------\n` +
+        `💻 Laptop: ${laptop.name}\n` +
+        `🏷️ Condition: ${laptop.condition}\n` +
+        `💰 Price: ${formatPrice(laptop.price)}\n` +
+        `🛡️ Warranty: 1-Year Full Warranty + 14-Day Exchange/Return\n` +
+        `----------------------------------\n` +
+        `👤 Full Name: ${name}\n` +
+        `📍 Address: ${address}\n` +
+        `📞 Primary Phone: ${phone1}\n` +
+        `📱 Secondary Phone: ${phone2}\n` +
+        `⏰ Available Hours: ${availableTime}`
+      );
+
+      document.getElementById('sendOrderWhatsAppBtn').href = `https://wa.me/${STORE_WHATSAPP}?text=${whatsappMessage}`;
+
+      orderFormStep.classList.add('hidden');
+      orderSuccessStep.classList.remove('hidden');
+    });
+
+    // Initialize catalog on load
+    renderCatalog();
+  </script>
+</body>
+</html>
